@@ -1,0 +1,32 @@
+# Arduino IDE
+*.elf
+*.eep
+*.hex
+*.map
+*.sym
+*.lss
+*.bin
+
+# Build directories
+build/
+.build/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.clang_complete
+.gcc-flags.json
+
+# IDE files
+.DS_Store
+.vscode/
+.idea/
+*.sublime-*
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
